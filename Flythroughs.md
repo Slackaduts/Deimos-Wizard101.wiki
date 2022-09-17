@@ -1,6 +1,6 @@
 # How to make flythroughs
+## Basic Info
 **First, there's 3 things you need to know about the camera.**
-
 Every camera command takes in either an **XYZ** or an **Orient**, or both.
 
 An XYZ is a point in 3D space, think of it as the "where" of the command.
@@ -15,11 +15,11 @@ Now that you know about these, here's how you define them in a command (Examples
     Orient(1, 3.14, 0)
 
 Keep in mind **Orients are done using radians**, with the exception of rotating_glide_to.
-
+## Equations
 For even more advanced users, you can define equations in number fields. For instance, if you wanted to add 100 to your Z, you would:
 
     XYZ(, , + 100)
-
+## Syntax
 Now that you know how to deal with coordinates and rotations, here's the syntax for flythrough commands:
 
     action, coordinate/rotation*, time
@@ -35,7 +35,9 @@ Glide the camera to a specific XYZ over a specific time. Can also take in anothe
     glideto, XYZ(542, 392, 211), Orient(pi, 0, 0), 10
 
 ### rotatingglideto
-Does the same thing as glideto, but instead of specifying a focus XYZ or an Orient, you specify how many degrees you also want each rotation of the camera to rotate.** Keep in mind specifically this Orient is in degrees, for ease of use**. Example:
+Does the same thing as glideto, but instead of specifying a focus XYZ or an Orient, you specify how many degrees you also want each rotation of the camera to rotate.
+
+**Keep in mind specifically this Orient is in degrees, for ease of use**. Example:
 
     rotatingglideto, XYZ(542, 392, 211), Orient(360, 0, 0), 10
 
