@@ -14,7 +14,7 @@ Now that you know about these, here's how you define them in a command (Examples
     XYZ(100, 300, 50)
     Orient(1, 3.14, 0)
 
-Keep in mind **Orients are done using radians**, with the exception of rotating_glide_to.
+Keep in mind **Orients are done using radians**, with the exception of rotatingglideto.
 ### Equations
 For even more advanced users, you can define equations in number fields. For instance, if you wanted to add 100 to your Z, you would:
 
