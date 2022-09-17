@@ -1,5 +1,6 @@
 # **How to make flythroughs**:
-### First, there's 3 things you need to know about the camera. 
+**First, there's 3 things you need to know about the camera. **
+
 Every camera command takes in either an **XYZ** or an **Orient**, or both.
 
 An XYZ is a point in 3D space, think of it as the "where" of the command.
