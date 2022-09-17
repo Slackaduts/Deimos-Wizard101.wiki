@@ -3,9 +3,9 @@
 **First, there's 3 things you need to know about the camera.**
 Every camera command takes in either an **XYZ** or an **Orient**, or both.
 
-An XYZ is a point in 3D space, think of it as the "where" of the command.
+An **XYZ** is a point in 3D space, think of it as the "where" of the command.
 
-An Orient is a set of rotations in 3D space. This is defined by **Pitch, Roll, and Yaw** (in this order).
+An **Orient** is a set of rotations in 3D space. This is defined by **Pitch, Roll, and Yaw** (in this order).
 
 **Pitch is Up/Down, Roll tilts the screen Left/Right, and Yaw is Left/Right rotation.**
 
