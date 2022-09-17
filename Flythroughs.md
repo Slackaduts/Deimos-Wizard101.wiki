@@ -26,7 +26,7 @@ Now that you know how to deal with coordinates and rotations, here's the syntax 
 
 Action is the command for what you want the camera to do, coordinates/rotations are afterwards, and the last argument is time, if applicable.
 
-## Here's the list of commands:
+## Command List:
 
 **glideto**: Glide the camera to a specific XYZ over a specific time. Can also take in another XYZ param as one to look at (prefaced by lookat, ), or an Orient to lock the camera at. Examples:
 
