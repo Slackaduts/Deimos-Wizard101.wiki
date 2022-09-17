@@ -1,7 +1,7 @@
 # How to make Bots
 ## Basic Info
 
-For information on XYZ's and Orients, check [the Flythroughs section of this wiki](https://github.com/Slackaduts/Deimos-Wizard101/wiki/Flythroughs).
+For information on XYZ's and Orients, check [[the Flythroughs section of this wiki|Flythroughs#basic-info]].
 
 ### Syntax
 
