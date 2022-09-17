@@ -1,4 +1,4 @@
-# How to make flythroughs
+# How to make Flythroughs
 ## Basic Info
 **First, there's 3 things you need to know about the camera.**
 Every camera command takes in either an **XYZ** or an **Orient**, or both.
