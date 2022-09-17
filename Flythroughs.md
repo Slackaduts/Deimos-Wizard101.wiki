@@ -1,5 +1,7 @@
-**HOW TO MAKE FLYTHROUGHS**:
-First, there's 2 things you need to know about the camera. Every camera command takes in either an **XYZ** or an **Orient**.
+# **How to make flythroughs**:
+### First, there's 3 things you need to know about the camera. 
+Every camera command takes in either an **XYZ** or an **Orient**, or both.
+
 An XYZ is a point in 3D space, think of it as the "where" of the command.
 
 An Orient is a set of rotations in 3D space. This is defined by **Pitch, Roll, and Yaw** (in this order).
@@ -23,7 +25,7 @@ Now that you know how to deal with coordinates and rotations, here's the syntax 
 
 Action is the command for what you want the camera to do, coordinates/rotations are afterwards, and the last argument is time, if applicable.
 
-Here's the list of commands:
+## Here's the list of commands:
 
 **glideto**: Glide the camera to a specific XYZ over a specific time. Can also take in another XYZ param as one to look at (prefaced by lookat, ), or an Orient to lock the camera at. Examples:
 
