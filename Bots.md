@@ -32,6 +32,18 @@ Teleports the client(s) to a specified XYZ. Does not move afterward. Example:
 
     p1, tp, XYZ(0, 0, 0)
 
+Optional parameter "closestmob" or "mob" teleports to each listed client's nearest mob.  Example:
+
+    p1, tp, closestmob
+
+Optional parameter "quest", "questpos", or "questposition" teleports each listed client to their own quest position.  Example:
+
+    mass, tp, quest
+
+You can also optionally enter a client as the third parameter.  This will teleport the listed clients to the client that you provide.  Note that unlike the first parameter, you can only provide one client to be teleported to.  In this example, we teleport all clients except p1 to client p1:
+
+    except p1, tp, p1
+
 ### walkto or goto
 Walks the client(s) in a straight line to a specified XYZ. Keep in mind the Z coordinate here is irrelevant. Example:
 
