@@ -83,7 +83,12 @@ Optional 'ifneeded' parameter will force buypotions to only buy potions when you
 ### sleep, wait, or delay
 Delays for a specified number of seconds. Example:
 
-    p1, sleep, 2
+    sleep, 2
+
+### kill, killbot, stop, stopbot, end, exit
+Kills the bot.  Allows for running bots once, instead of looping infinitely.  Example:
+
+    kill
 
 ### logoutandin or relog
 Logs out and then logs back in on the specified client(s). Example:
