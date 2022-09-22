@@ -57,6 +57,10 @@ Waits for the zone to change on the specified client(s) Optional "completion" ar
 
     p1, waitforzonechange, completion
 
+Optional 'zone' parameter (and a fourth parameter providing the name of the zone) allows for safe zone changes that avoid race conditions.  waitforzonechange will specifically wait until the client's zone is different than the zone name provided.  To be clear, the zone name you provide is the zone you are coming from, not going to.  In this example, the bot will wait for our zone to change from ravenwood to anything else:
+
+    mass, waitforzonechange, zone, WizardCity/WC_Ravenwood
+
 ### waitforfree
 Waits until the specified client(s) is not in combat, dialogue, or a loading screen. Optional "completion" argument waits for the opposite of this. Example:
 
