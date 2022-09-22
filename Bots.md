@@ -67,10 +67,18 @@ Uses a potion on the specified client(s). Example:
 
     p1, usepotion
 
+Optionally you can include a third (health) and fourth (mana) parameter.  A potion will then only be used if your health falls below the provided values (note that these are percentages).  In this example, a potion will be used if your health falls below 50% or your mana falls below 15%:
+
+    mass, usepotion, 50, 15
+
 ### buypotions
 Buys potions on the specified client(s). Returns via a mark location. Example:
 
     p1, buypotions
+
+Optional 'ifneeded' parameter will force buypotions to only buy potions when you run out of potions.  Note: does not work on clients that are level 5 or below.  Example:
+
+    mass, buypotions, ifneeded
 
 ### sleep, wait, or delay
 Delays for a specified number of seconds. Example:
@@ -93,9 +101,14 @@ Clicks the specified window, by its window path. Example:
     p1, clickwindow, ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
 
 ### friendtp or friendteleport
-Uses the friend port feature to sync up clients. Your client string MUST not contain the client you're porting to. Example:
+Uses the friend teleport feature to sync up clients.  Enter a wizard name as the third parameter and the selected clients will read their friends list and teleport to the wizard with the matching name.  Example:
 
-    except p1, friendtp, p1
+    except p1, friendtp, Connor Storm
+
+For rare cases in which you have multiple friended wizards with the same name, you can enter 'icon' as the third parameter.  The selected clients will teleport to the wizard on their friend list that has been given a fish icon.  This is NOT recommended, and most people should use the wizard name method. 
+ Example:
+
+    except p1, friendtp, icon
 
 ### waitforwindow or waitforpath
 Waits for a specific window, by its path, to be visible. Optional "completion" argument waits for the opposite of this. Example:
@@ -110,4 +123,9 @@ Teleports to the entity that closest matches a specified name. This works with i
 ### log, debug, or print
 Logs a string of text. Example:
 
-    p1, print, This is a log.
+    print, This is a log.
+
+### tozone
+Attempts to teleport clients to the provided zone.  This does not work for all zones, but will work for most main street zones in the game.  Example:
+
+    mass, tozone, WizardCity/WC_Ravenwood
