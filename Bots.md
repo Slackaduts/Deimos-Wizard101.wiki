@@ -40,7 +40,7 @@ Optional parameter "quest", "questpos", or "questposition" teleports each listed
 
     mass, tp, quest
 
-You can also optionally enter a client as the third parameter.  This will teleport the listed clients to the client that you provide.  Note that unlike the first parameter, you can only provide one client to be teleported to.  In this example, we teleport all clients except p1 to client p1:
+You can also optionally enter a client as the third parameter.  This will teleport the listed clients to the client that you provide.  Note that unlike the first parameter, you can only provide one client to be teleported to.  This only works if the provided client is in the same zone as the teleporting clients.  If you need inter-zone teleporting, use the friendtp command instead.  In this example, we teleport all clients except p1 to client p1:
 
     except p1, tp, p1
 
