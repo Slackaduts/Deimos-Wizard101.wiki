@@ -151,7 +151,7 @@ Waits for a specific window, by its path, to be visible. Optional "completion" a
 ### entitytp or entityteleport
 Teleports to the entity that closest matches a specified name. This works with inexact names. Example:
 
-    p1, entitytp Mana
+    p1 entitytp Mana
 
 ### log, debug, or print
 Logs a string of text. Example:
