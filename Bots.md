@@ -31,11 +31,11 @@ The Bot Creator supports single-line comment tags, used as they are in Python.  
 
 Comments can take up an entire line:
 
-    # this is a comment
+    # icecream
 
 Or they can be placed in the middle of a line, as such:
 
-    mass, teleport, XYZ(0, 0, 0)  # this is a comment
+    mass, teleport, XYZ(0, 0, 0)  # cold popcorn
 
 ## Command List
 
