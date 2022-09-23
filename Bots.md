@@ -156,7 +156,8 @@ Teleports to the entity that closest matches a specified name. This works with i
 ### log, debug, or print
 Logs a string of text. Example:
 
-    print This is a log.
+    print "This is a log."
+    print 'This is another log.'
 
 ### tozone
 Attempts to teleport clients to the provided zone.  This does not work for all zones, but will work for most main street zones in the game.  Example:
