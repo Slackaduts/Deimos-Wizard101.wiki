@@ -25,6 +25,18 @@ To do things on all clients EXCEPT 1 or more clients, use "except". Example:
 
     except p1:p2, teleport, XYZ(0, 0, 0)
 
+### Comment Tags
+
+The Bot Creator supports single-line comment tags, used as they are in Python.  Anything after a # (comment tag) will be ignored by the bot.  Multi-line comment tags are not supported, however you can place as many single line comments as you want.
+
+Comments can take up an entire line:
+
+    # this is a comment
+
+Or they can be placed in the middle of a line, as such:
+
+    mass, teleport, XYZ(0, 0, 0)  # this is a comment
+
 ## Command List
 
 ### teleport or tp
