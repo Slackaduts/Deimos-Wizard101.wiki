@@ -42,19 +42,19 @@ Or they can be placed in the middle of a line, as such:
 ### teleport or tp
 Teleports the client(s) to a specified XYZ. Does not move afterward. Example:
 
-    p1, tp, XYZ(0, 0, 0)
+    p1 tp XYZ(0, 0, 0)
 
 Optional parameter "closestmob" or "mob" teleports to each listed client's nearest mob.  Example:
 
-    p1, tp, closestmob
+    p1 tp closestmob
 
 Optional parameter "quest", "questpos", or "questposition" teleports each listed client to their own quest position.  Example:
 
-    mass, tp, quest
+    mass tp quest
 
 You can also optionally enter a client as the third parameter.  This will teleport the listed clients to the client that you provide.  This only works if the provided client is in the same zone as the teleporting clients.  If you need inter-zone teleporting, use the friendtp command instead.  In this example, we teleport all clients except p1 to client p1:
 
-    except p1, tp, p1
+    except p1 tp p1
 
 ### walkto or goto
 Walks the client(s) in a straight line to a specified XYZ. Keep in mind the Z coordinate here is irrelevant. Example:
@@ -74,12 +74,12 @@ Waits for dialogue to appear on the specified client(s). Optional "completion" a
 ### waitforbattle or waitforcombat
 Waits for combat on the specified client(s). Optional "completion" argument waits for combat to stop. Example:
 
-    p1 waitforcombat, completion
+    p1 waitforcombat completion
 
 ### waitforzonechange
 Waits for the zone to change on the specified client(s) Optional "completion" argument waits for the loading screen to finish. Example:
 
-    p1 waitforzonechange, completion
+    p1 waitforzonechange completion
 
 Optional 'zone' parameter (and a fourth parameter providing the name of the zone) allows for safe zone changes that avoid race conditions.  waitforzonechange will specifically wait until the client's zone is different than the zone name provided.  To be clear, the zone name you provide is the zone you are coming from, not going to.  In this example, the bot will wait for our zone to change from ravenwood to anything else:
 
@@ -97,7 +97,7 @@ Uses a potion on the specified client(s). Example:
 
 Optionally you can include a third (health) and fourth (mana) parameter.  A potion will then only be used if your health falls below the provided values (note that these are percentages).  In this example, a potion will be used if your health falls below 50% or your mana falls below 15%:
 
-    mass usepotion, 50, 15
+    mass usepotion 50, 15
 
 ### buypotions
 Buys potions on the specified client(s). Returns via a mark location. Example:
@@ -131,7 +131,7 @@ Clicks at the specified screen X and screen Y. Example:
 ### clickwindow
 Clicks the specified window, by its window path. Example:
 
-    p1, clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
+    p1 clickwindow ['WorldView', 'windowHUD', 'compassAndTeleporterButtons', 'OpenCantripsButton']
 
 ### friendtp or friendteleport
 Uses the friend teleport feature to sync up clients.  Enter a wizard name as the third parameter and the selected clients will read their friends list and teleport to the wizard with the matching name.  Example:
@@ -158,6 +158,10 @@ Logs a string of text. Example:
 
     print "This is a log."
     print 'This is another log.'
+
+Optional "window" parameter lets you print out text from a window, by its path. Example:
+
+    print window ["WorldView", "windowHUD", "QuestHelperHud", "ElementWindow", "", "txtGoalName"]
 
 ### tozone
 Attempts to teleport clients to the provided zone.  This does not work for all zones, but will work for most main street zones in the game.  Example:
