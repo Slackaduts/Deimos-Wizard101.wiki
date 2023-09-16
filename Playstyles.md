@@ -3,7 +3,7 @@
 Playstyles are essentially defining your own combat AI. Keep in mind that for now, combat is blind to combat conditions. For instance, if the enemy shields or weaknesses combat has no clue this happened.
 
 ### Syntax
-{round specifier} spell[enchant] @ target
+```{round specifier} spell[enchant] @ target```
 
 ### Round Specifier
 ```{#}```: forces a spell to be cast on a specific round.
