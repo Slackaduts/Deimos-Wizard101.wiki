@@ -71,7 +71,7 @@ Keep in mind also that AOE effects will be rejected unless an AOE is specified i
 
 Examples:
 - ```any<damage & heal>[epic] @ enemy``` (Casts only spells that hit and heal, like Dark & Stormy or Dog Tracy)
-- ```any<damage & aura & out_damage> (Casts only spells that hit and apply a damage buff aura, like Stormwing```
+- ```any<damage & aura & out_damage>``` (Casts only spells that hit and apply a damage buff aura, like Stormwing)
 - ```any<heal & aoe>[radical]``` (Casts only AOE heal spells)
 - ```any<blade & out_damage> @ self``` (Casts only damage blades)
 
