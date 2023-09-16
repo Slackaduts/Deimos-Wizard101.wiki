@@ -5,9 +5,11 @@ Playstyles are essentially defining your own combat AI. Keep in mind that for no
 ### Syntax
 ```{round specifier} spell[enchant] @ target```
 
-### Round Specifier
+### Round Specifier (Optional)
 ```{#}```: forces a spell to be cast on a specific round.
 Example: ```{3} Tempest[epic]``` would force tempest to be enchanted and cast on round 3.
+
+Note that this is optional.
 
 ## Spell
 ### Casting by name
