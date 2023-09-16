@@ -124,7 +124,7 @@ Tempest[Epic]
 
 If you do not specify a client, the default config will be used.
 
-### Default config
+## Default config
 
 The default will prioritize every buff over hitting, so it's good if you pack minimal buffs into your desired hit.
 
