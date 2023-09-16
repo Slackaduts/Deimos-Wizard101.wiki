@@ -123,3 +123,11 @@ Tempest[Epic]
 ```
 
 If you do not specify a client, the default config will be used.
+
+### Default config
+
+The default will prioritize every buff over hitting, so it's good if you pack minimal buffs into your desired hit.
+
+```
+any<trap & inc_damage>[potent] @ enemy | any<trap & inc_damage & aoe>[potent] | any<blade & out_damage>[sharp] @ self | any<blade & out_damage & aoe>[sharp] | any<global> | any<aura & out_damage> | any<shadow> | any<damage & aoe>[epic] | any<damage>[epic] @ enemy
+```
