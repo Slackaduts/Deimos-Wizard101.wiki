@@ -118,9 +118,9 @@ To specify that a config is for a specific client, simply have a line before it 
 Example:
 
 ```
-###p1
+### p1
 Elemental Blade @ ally(1)
-###p2
+### p2
 Tempest[Epic]
 ```
 
